@@ -1,0 +1,9 @@
+# Ignore all zip files
+*.zip
+
+# Ignore Python bytecode and cache
+**/__pycache__/
+*.py[cod]
+
+# Ignore data and result folders
+data/
